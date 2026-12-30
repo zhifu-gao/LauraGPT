@@ -19,6 +19,9 @@ I’m **Zhifu Gao**, a speech researcher at **Alibaba**. I build multilingual sp
 
 ## Recent work
 
+**Qwen-Audio-Jev** · [Code](https://github.com/QwenAudio/Qwen-Audio-Jev) · [Demo](https://qwenaudio.github.io/qwen-audio-jev/) · [Report](https://arxiv.org/abs/2610.21614)<br>
+Jev can identify a sound, check whether two recordings feature the same speaker, or rate speech quality. A dedicated decision head returns probabilities or a score in a single forward pass.
+
 **Qwen-Audio-3.1-ASR** · [Demo](https://qwenaudio.github.io/qwen-audio-3.1-asr/) · [Report](https://arxiv.org/abs/2610.28711)<br>
 Our models support 30 languages and 16 Chinese dialects. For recorded conversations, Flash and Next can transcribe overlapping speech with speaker labels and timestamps.
 
