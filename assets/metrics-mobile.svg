@@ -1,34 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="324" viewBox="0 0 560 324">
-  <defs>
-    <linearGradient id="bg" x2="1" y2=".35">
-      <stop stop-color="#081828"/><stop offset=".52" stop-color="#10253e"/><stop offset="1" stop-color="#1b1d41"/>
-    </linearGradient>
-  </defs>
-  <rect width="100%" height="100%" rx="16" fill="url(#bg)"/>
-  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
-    <g transform="translate(0 0)">
-      <text x="140" y="81" font-size="57" font-weight="700" fill="#f5faff">44</text>
-      <g transform="translate(67 103)" fill="none" stroke="#55e2d3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v15H5V2z M14 2v6h5 M9 12h6 M9 16h5"/></g>
-      <text x="158" y="125" font-size="28" fill="#d6e4f6">Papers</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="708" height="348" viewBox="0 0 708 348">
+  <style>
+    .panel { fill:#f6f9fd; stroke:#d6e1ee }
+    .count { fill:#10223c }
+    .label { fill:#455b77 }
+    @media (prefers-color-scheme:dark) {
+      .panel { fill:#111c2d; stroke:#2c405b }
+      .count { fill:#f2f7ff }
+      .label { fill:#c2d1e5 }
+      .icon { stroke:currentColor }
+    }
+  </style>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(0 0)" color="#23cdb2">
+      <rect x="1" y="1" width="342" height="162" rx="19" stroke-width="2" class="panel"/>
+      <rect x="2" y="2" width="340" height="160" rx="18" fill="#23cdb2" opacity=".05"/>
+      <rect x="27" y="48" width="68" height="68" rx="20" fill="#23cdb2" opacity=".17"/>
+      <g class="icon" transform="translate(41 62) scale(1.66)" fill="none" stroke="#007b76" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v15H5V2z M14 2v6h5 M9 12h6 M9 16h5"/></g>
+      <text class="count" x="118" y="83" font-size="57" font-weight="700" letter-spacing="-1.5">44</text>
+      <text class="label" x="119" y="125" font-size="28">Papers</text>
     </g>
-    <g transform="translate(280 0)">
-      <path d="M0 32v98" stroke="#a5c4ef" stroke-opacity=".24"/>
-      <text x="140" y="81" font-size="57" font-weight="700" fill="#f5faff">4,031</text>
-      <g transform="translate(55 103)" fill="none" stroke="#75c9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h6v7c0 4-2 6-6 7v-3c2-1 3-2 3-4H4z M15 5h6v7c0 4-2 6-6 7v-3c2-1 3-2 3-4h-3z"/></g>
-      <text x="158" y="125" font-size="28" fill="#d6e4f6">Citations</text>
+    <g transform="translate(364 0)" color="#439dff">
+      <rect x="1" y="1" width="342" height="162" rx="19" stroke-width="2" class="panel"/>
+      <rect x="2" y="2" width="340" height="160" rx="18" fill="#439dff" opacity=".05"/>
+      <rect x="27" y="48" width="68" height="68" rx="20" fill="#439dff" opacity=".17"/>
+      <g class="icon" transform="translate(41 62) scale(1.66)" fill="none" stroke="#145db7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h6v7c0 4-2 6-6 7v-3c2-1 3-2 3-4H4z M15 5h6v7c0 4-2 6-6 7v-3c2-1 3-2 3-4h-3z"/></g>
+      <text class="count" x="118" y="83" font-size="57" font-weight="700" letter-spacing="-1.5">4,031</text>
+      <text class="label" x="119" y="125" font-size="28">Citations</text>
     </g>
-    <g transform="translate(0 162)">
-      <path d="M26 0h228" stroke="#a5c4ef" stroke-opacity=".24"/>
-      <text x="140" y="81" font-size="57" font-weight="700" fill="#f5faff">7</text>
-      <g transform="translate(39 103)" fill="none" stroke="#aeaaff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a3 3 0 0 1 3-3h13v14H7a3 3 0 0 0 0 6h13v-6 M9 2v8l3-2 3 2V2"/></g>
-      <text x="158" y="125" font-size="28" fill="#d6e4f6">Core repos</text>
+    <g transform="translate(0 184)" color="#ae89ff">
+      <rect x="1" y="1" width="342" height="162" rx="19" stroke-width="2" class="panel"/>
+      <rect x="2" y="2" width="340" height="160" rx="18" fill="#ae89ff" opacity=".05"/>
+      <rect x="27" y="48" width="68" height="68" rx="20" fill="#ae89ff" opacity=".17"/>
+      <g class="icon" transform="translate(41 62) scale(1.66)" fill="none" stroke="#6744b5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a3 3 0 0 1 3-3h13v14H7a3 3 0 0 0 0 6h13v-6 M9 2v8l3-2 3 2V2"/></g>
+      <text class="count" x="118" y="83" font-size="57" font-weight="700" letter-spacing="-1.5">7</text>
+      <text class="label" x="119" y="125" font-size="28">Core repos</text>
     </g>
-    <g transform="translate(280 162)">
-      <path d="M0 32v98" stroke="#a5c4ef" stroke-opacity=".24"/>
-      <path d="M26 0h228" stroke="#a5c4ef" stroke-opacity=".24"/>
-      <text x="140" y="81" font-size="57" font-weight="700" fill="#f5faff">67,323</text>
-      <g transform="translate(44 103)" fill="none" stroke="#ffce7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.1 6.5 7.1 1-5.1 5 1.2 7-6.3-3.3-6.3 3.3 1.2-7-5.1-5 7.1-1z"/></g>
-      <text x="158" y="125" font-size="28" fill="#d6e4f6">Total stars</text>
+    <g transform="translate(364 184)" color="#ffba44">
+      <rect x="1" y="1" width="342" height="162" rx="19" stroke-width="2" class="panel"/>
+      <rect x="2" y="2" width="340" height="160" rx="18" fill="#ffba44" opacity=".05"/>
+      <rect x="27" y="48" width="68" height="68" rx="20" fill="#ffba44" opacity=".17"/>
+      <g class="icon" transform="translate(41 62) scale(1.66)" fill="none" stroke="#995808" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.1 6.5 7.1 1-5.1 5 1.2 7-6.3-3.3-6.3 3.3 1.2-7-5.1-5 7.1-1z"/></g>
+      <text class="count" x="118" y="83" font-size="57" font-weight="700" letter-spacing="-1.5">67,323</text>
+      <text class="label" x="119" y="125" font-size="28">Total stars</text>
     </g>
   </g>
 </svg>

@@ -53,26 +53,31 @@ def replace_block(source, key, body):
     return source.split(start)[0] + f"{start}\n{body}\n{end}" + source.split(end)[1]
 
 
+# Cards are laid out in a single row on desktops and two rows on phones.
 def card(values, columns):
-    width, height = 280 * columns, 162 * (4 // columns)
+    width, height = 364 * columns - 20, 184 * (4 // columns) - 20
     parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
-  <defs>
-    <linearGradient id="bg" x2="1" y2=".35">
-      <stop stop-color="#081828"/><stop offset=".52" stop-color="#10253e"/><stop offset="1" stop-color="#1b1d41"/>
-    </linearGradient>
-  </defs>
-  <rect width="100%" height="100%" rx="16" fill="url(#bg)"/>
-  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">''']
-    for i, (value, label, color, icon_x) in enumerate(values):
-        y, x = divmod(i, columns)
-        parts.append(f'''    <g transform="translate({x * 280} {y * 162})">''')
-        if x:
-            parts.append('      <path d="M0 32v98" stroke="#a5c4ef" stroke-opacity=".24"/>')
-        if y:
-            parts.append('      <path d="M26 0h228" stroke="#a5c4ef" stroke-opacity=".24"/>')
-        parts.append(f'''      <text x="140" y="81" font-size="57" font-weight="700" fill="#f5faff">{value:,}</text>
-      <g transform="translate({icon_x} 103)" fill="none" stroke="{color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{ICONS[i]}</g>
-      <text x="158" y="125" font-size="28" fill="#d6e4f6">{label}</text>
+  <style>
+    .panel {{ fill:#f6f9fd; stroke:#d6e1ee }}
+    .count {{ fill:#10223c }}
+    .label {{ fill:#455b77 }}
+    @media (prefers-color-scheme:dark) {{
+      .panel {{ fill:#111c2d; stroke:#2c405b }}
+      .count {{ fill:#f2f7ff }}
+      .label {{ fill:#c2d1e5 }}
+      .icon {{ stroke:currentColor }}
+    }}
+  </style>
+  <g font-family="Arial, Helvetica, sans-serif">''']
+    for i, (value, label, light, dark) in enumerate(values):
+        row, col = divmod(i, columns)
+        parts.append(f'''    <g transform="translate({col * 364} {row * 184})" color="{dark}">
+      <rect x="1" y="1" width="342" height="162" rx="19" stroke-width="2" class="panel"/>
+      <rect x="2" y="2" width="340" height="160" rx="18" fill="{dark}" opacity=".05"/>
+      <rect x="27" y="48" width="68" height="68" rx="20" fill="{dark}" opacity=".17"/>
+      <g class="icon" transform="translate(41 62) scale(1.66)" fill="none" stroke="{light}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">{ICONS[i]}</g>
+      <text class="count" x="118" y="83" font-size="57" font-weight="700" letter-spacing="-1.5">{value:,}</text>
+      <text class="label" x="119" y="125" font-size="28">{label}</text>
     </g>''')
     return "\n".join(parts) + "\n  </g>\n</svg>\n"
 
@@ -94,10 +99,10 @@ def main():
     table.append(f"| **{len(repos)} repositories** | **{total:,}** |")
     details = replace_block(source, "repos", "\n".join(table))
     values = [
-        (len(titles), "Papers", "#55e2d3", 67),
-        (citations, "Citations", "#75c9ff", 55),
-        (len(repos), "Core repos", "#aeaaff", 39),
-        (total, "Total stars", "#ffce7d", 44),
+        (len(titles), "Papers", "#007b76", "#23cdb2"),
+        (citations, "Citations", "#145db7", "#439dff"),
+        (len(repos), "Core repos", "#6744b5", "#ae89ff"),
+        (total, "Total stars", "#995808", "#ffba44"),
     ]
     alt = (f"{len(titles)} papers including preprints and reports, {citations:,} Google Scholar "
            f"citations, {len(repos)} core repositories, {total:,} GitHub stars")
@@ -109,7 +114,7 @@ def main():
   </picture>
 </a>
 
-<sub><a href="{link}">Papers, reports &amp; project stats ↗</a> &nbsp; · &nbsp; Scholar ({scholar_date}) &nbsp; · &nbsp; GitHub ({today})</sub>'''
+<p align="center"><sub><a href="{link}">Papers, reports &amp; project stats ↗</a><br>Scholar&nbsp;({scholar_date.replace(" ", "&nbsp;")})&nbsp; · &nbsp;GitHub&nbsp;({today.replace(" ", "&nbsp;")})</sub></p>'''
     profile = replace_block(readme.read_text(encoding="utf-8"), "metrics", block)
     # Write only after the full set of sources has passed validation.
     for path, content in [(metrics, details), (readme, profile),
