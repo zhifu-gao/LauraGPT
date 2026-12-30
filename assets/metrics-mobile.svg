@@ -40,7 +40,7 @@
       <rect x="2" y="2" width="340" height="160" rx="18" fill="#ffba44" opacity=".05"/>
       <rect x="27" y="48" width="68" height="68" rx="20" fill="#ffba44" opacity=".17"/>
       <g class="icon" transform="translate(41 62) scale(1.66)" fill="none" stroke="#995808" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.1 6.5 7.1 1-5.1 5 1.2 7-6.3-3.3-6.3 3.3 1.2-7-5.1-5 7.1-1z"/></g>
-      <text class="count" x="118" y="83" font-size="57" font-weight="700" letter-spacing="-1.5">67,326</text>
+      <text class="count" x="118" y="83" font-size="57" font-weight="700" letter-spacing="-1.5">67,327</text>
       <text class="label" x="119" y="125" font-size="28">Total stars</text>
     </g>
   </g>

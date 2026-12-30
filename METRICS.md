@@ -23,12 +23,12 @@ GitHub · 30 Dec 2026
 | --- | ---: |
 | [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice) | 25,074 |
 | [modelscope/FunASR](https://github.com/modelscope/FunASR) | 21,518 |
-| [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice) | 10,032 |
+| [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice) | 10,033 |
 | [modelscope/FunClip](https://github.com/modelscope/FunClip) | 6,748 |
 | [QwenAudio/Fun-ASR](https://github.com/QwenAudio/Fun-ASR) | 1,654 |
 | [ddlBoJack/emotion2vec](https://github.com/ddlBoJack/emotion2vec) | 1,225 |
 | [X-LANCE/SLAM-LLM](https://github.com/X-LANCE/SLAM-LLM) | 1,075 |
-| **7 repositories** | **67,326** |
+| **7 repositories** | **67,327** |
 <!-- repos:end -->
 
 [FunASR](https://github.com/modelscope/FunASR) is the speech toolkit. [Fun-ASR](https://github.com/QwenAudio/Fun-ASR) is the model repository.
