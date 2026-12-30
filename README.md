@@ -15,7 +15,7 @@ I’m **Zhifu Gao**, a speech researcher at **Alibaba**. I build multilingual sp
 <a href="https://github.com/LauraGPT/LauraGPT/blob/main/METRICS.md">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/metrics-mobile.svg">
-    <img src="./assets/metrics.svg" width="100%" alt="44 papers including preprints and reports, 4,031 Google Scholar citations, 7 core repositories, 67,323 GitHub stars">
+    <img src="./assets/metrics.svg" width="100%" alt="44 papers including preprints and reports, 4,031 Google Scholar citations, 7 core repositories, 67,326 GitHub stars">
   </picture>
 </a>
 
