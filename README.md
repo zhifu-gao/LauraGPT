@@ -12,14 +12,14 @@
 I’m **Zhifu Gao**, a speech researcher at **Alibaba**. I build multilingual speech recognition systems for conversations where people talk over one another, switch languages mid-sentence, and use unfamiliar names.
 
 <!-- metrics:start -->
-<a href="https://github.com/LauraGPT/LauraGPT/blob/main/METRICS.md">
+<a href="./METRICS.md">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/metrics-mobile.svg">
     <img src="./assets/metrics.svg" width="100%" alt="44 papers including preprints and reports, 4,031 Google Scholar citations, 7 core repositories, 67,326 GitHub stars">
   </picture>
 </a>
 
-<p align="center"><sub><a href="https://github.com/LauraGPT/LauraGPT/blob/main/METRICS.md">Papers, reports &amp; project stats ↗</a><br>Scholar&nbsp;(16&nbsp;Dec&nbsp;2026)&nbsp; · &nbsp;GitHub&nbsp;(30&nbsp;Dec&nbsp;2026)</sub></p>
+<p align="center"><sub><a href="./METRICS.md">Papers, reports &amp; project stats ↗</a><br>Scholar&nbsp;(16&nbsp;Dec&nbsp;2026)&nbsp; · &nbsp;GitHub&nbsp;(30&nbsp;Dec&nbsp;2026)</sub></p>
 <!-- metrics:end -->
 
 ## Recent work

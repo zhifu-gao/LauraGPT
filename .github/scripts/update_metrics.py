@@ -26,7 +26,7 @@ ICONS = (
 
 
 def fetch(name):
-    headers = {"Accept": "application/vnd.github+json", "User-Agent": "LauraGPT-profile"}
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "github-profile-metrics"}
     if token := os.getenv("GITHUB_TOKEN"):
         headers["Authorization"] = f"Bearer {token}"
     req = Request("https://api.github.com/repos/" + name, headers=headers)
@@ -106,7 +106,7 @@ def main():
     ]
     alt = (f"{len(titles)} papers including preprints and reports, {citations:,} Google Scholar "
            f"citations, {len(repos)} core repositories, {total:,} GitHub stars")
-    link = "https://github.com/LauraGPT/LauraGPT/blob/main/METRICS.md"
+    link = "./METRICS.md"
     block = f'''<a href="{link}">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/metrics-mobile.svg">

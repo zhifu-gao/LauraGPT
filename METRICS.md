@@ -1,6 +1,6 @@
 # Research and open source
 
-[Back to my profile](https://github.com/LauraGPT) · [Publications](#publications) · [Repositories](#core-repositories)
+[Back to my profile](https://github.com/zhifu-gao) · [Publications](#publications) · [Repositories](#core-repositories)
 
 ## Google Scholar
 
