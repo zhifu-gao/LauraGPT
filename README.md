@@ -6,6 +6,17 @@
 
 I’m **Zhifu Gao**, a speech researcher at **Alibaba**. I build multilingual speech recognition systems for conversations where people talk over one another, switch languages mid-sentence, and use unfamiliar names.
 
+<!-- metrics:start -->
+<a href="https://github.com/LauraGPT/LauraGPT/blob/main/METRICS.md">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/metrics-mobile.svg">
+    <img src="./assets/metrics.svg" width="100%" alt="44 papers including preprints and reports, 4,031 Google Scholar citations, 7 core repositories, 67,323 GitHub stars">
+  </picture>
+</a>
+
+<sub><a href="https://github.com/LauraGPT/LauraGPT/blob/main/METRICS.md">Papers, reports &amp; project stats ↗</a> &nbsp; · &nbsp; Scholar (16 Dec 2026) &nbsp; · &nbsp; GitHub (30 Dec 2026)</sub>
+<!-- metrics:end -->
+
 ## Recent work
 
 **Qwen-Audio-3.1-ASR** · [Demo](https://qwenaudio.github.io/qwen-audio-3.1-asr/) · [Report](https://arxiv.org/abs/2610.28711)<br>
