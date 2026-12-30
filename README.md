@@ -25,8 +25,19 @@ Our models support 30 languages and 16 Chinese dialects. For recorded conversati
 **Fun-ASR** · [Code](https://github.com/QwenAudio/Fun-ASR) · [Nano demo](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · [Report](https://arxiv.org/abs/2509.12508)<br>
 We built Fun-ASR for noisy audio and code-switching. It supports streaming transcription and lets users supply names and technical terms as hotwords.
 
-## Selected work
+## Research highlights
 
-- **[MinMo](https://arxiv.org/abs/2501.06282)** supports full-duplex conversation, so you can interrupt it mid-sentence.
-- **[SenseVoice](https://github.com/QwenAudio/SenseVoice)** combines multilingual ASR, emotion recognition, and sound event detection. [Paper](https://arxiv.org/abs/2407.04051)
-- **[Paraformer](https://arxiv.org/abs/2206.08317)** predicts the transcript length and decodes tokens in parallel to speed up ASR.
+**Speech recognition**
+
+- **[FunASR](https://github.com/modelscope/FunASR)** is an open-source toolkit for training and deploying offline and streaming ASR systems. [Paper](https://arxiv.org/abs/2305.11013)
+- **[Paraformer](https://github.com/modelscope/FunASR/tree/main/funasr/models/paraformer)** predicts transcript length so it can decode all tokens in parallel. [Paper](https://arxiv.org/abs/2206.08317)
+
+**Audio understanding**
+
+- **[SenseVoice](https://github.com/QwenAudio/SenseVoice)** transcribes speech across languages, recognizes emotions, and detects sounds like laughter and applause. [Paper](https://arxiv.org/abs/2407.04051)
+- **[emotion2vec](https://github.com/ddlBoJack/emotion2vec)** uses self-supervised learning to capture emotion in speech at both frame and utterance levels. [Paper](https://arxiv.org/abs/2312.15185)
+
+**Speech synthesis and interaction**
+
+- **[CosyVoice](https://github.com/QwenAudio/CosyVoice)** turns text into speech in a reference speaker’s voice, even across languages. [Paper](https://arxiv.org/abs/2407.05407)
+- **[MinMo](https://qwenaudio.github.io/minmo/)** can listen while speaking, so you can interrupt it mid-sentence. [Paper](https://arxiv.org/abs/2501.06282)
