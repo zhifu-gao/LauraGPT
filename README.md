@@ -25,7 +25,7 @@ Our models support 30 languages and 16 Chinese dialects. For recorded conversati
 **Fun-ASR** · [Code](https://github.com/QwenAudio/Fun-ASR) · [Nano demo](https://huggingface.co/spaces/FunAudioLLM/Fun-ASR-Nano) · [Report](https://arxiv.org/abs/2509.12508)<br>
 We built Fun-ASR for noisy audio and code-switching. It supports streaming transcription and lets users supply names and technical terms as hotwords.
 
-## Earlier work
+## Selected work
 
 - **[MinMo](https://arxiv.org/abs/2501.06282)** supports full-duplex conversation, so you can interrupt it mid-sentence.
 - **[SenseVoice](https://github.com/QwenAudio/SenseVoice)** combines multilingual ASR, emotion recognition, and sound event detection. [Paper](https://arxiv.org/abs/2407.04051)
